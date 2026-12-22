@@ -2,15 +2,15 @@
 
 ## My Name
 
-Write your name.
+S Dhavan N Nanda.
 
 ## What I Learned in Foundation Month
 
-Write at least three things you learned.
+Basics Of Python
 
 ## Why I Selected Python
 
-Write your reason in your own words.
+Because I have learned in college
 
 ## My Career Goal
 
